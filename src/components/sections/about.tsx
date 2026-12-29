@@ -38,7 +38,7 @@ const skills = [
   {
     category: "AI/Automation",
     icon: <Workflow className="h-5 w-5" />,
-    items: ["n8n", "Zapier", "Make(Integromat)", "LangChain", "APIs", "Automation Workflows"],
+    items: ["n8n", "Zapier", "Make(Integromat)","GoHighLevel(GHL)","Airtable","Monday.com","RAG","LangChain", "APIs", "Automation Workflows"],
   },
 ]
 
@@ -67,7 +67,7 @@ export function About() {
 
               My expertise lies in combining robust server-side engineering with AI-powered automation- leveraging tools like Java, Node.js, Python, and modern APIs to create systems that are reliable, efficient, and easy to scale.
 
-              I have hands-on experience designing and implementing automation solutions using tools such as n8n, Zapier, Make, and LangChain, enabling seamless integration between services and intelligent data processing. From API integrations to workflow orchestration, I focus on building solutions that deliver real business value.
+              I have hands-on experience designing and implementing automation solutions using tools such as n8n, Zapier, Make, GHL, Monday.com, Airtable and LangChain, enabling seamless integration between services and intelligent data processing. From API integrations to workflow orchestration, I focus on building solutions that deliver real business value.
 
               I bridge the gap between backend engineering and automation, creating systems that not only work- but work smarter.
             </motion.p>
